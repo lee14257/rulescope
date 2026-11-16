@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rulescope"
+version = "0.1.0"
+description = "A zero-dependency Python library for evaluating risk rules with per-condition audit traces."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    { name = "Woo Chan Lee" }
+]
+keywords = ["fraud-detection", "rule-engine", "rules", "audit", "risk", "fintech"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/lee14257/rulescope"
+Repository = "https://github.com/lee14257/rulescope"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rulescope"]
